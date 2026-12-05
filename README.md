@@ -1,7 +1,7 @@
 <div align="center">
 
-  ## moved to forgejo
+  ## moved to codeberg
   this account is only used to contribute to other repos, for my projects pls visit the link below
-  ### https://git.gay/probablykate
+  ### https://codeberg.org/arwie
   
 </div>
